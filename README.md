@@ -11,7 +11,6 @@ MapCast is an interactive, map-based weather web app. Users can click anywhere o
 - **Modern UI:** Clean, mobile-responsive design using Leaflet.js and OpenStreetMap tiles.
 - **Tech Stack:** Node.js, Express, Axios, Leaflet, OpenWeatherMap API.
 
-
 ## 🚀 Getting Started
 
 ### 1. Clone the repository
@@ -82,7 +81,7 @@ npm start
 - **leaflet**: Interactive mapping
 - **OpenStreetMap Tiles:** Map baselayer
 
-***
+
 
 ## 📜 License
 
