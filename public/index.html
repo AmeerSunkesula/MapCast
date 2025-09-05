@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MapCast</title>
+    <!-- Main stylesheet for app layout and design -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Leaflet CSS for map rendering -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+    <!-- Google Fonts for modern typography -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+    <!-- Meteocons for weather icons (optional) -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/meteocons@1.0.2/meteocons.min.css">
+</head>
+
+<body>
+    <div class="container">
+        <!-- App header with title and instructions -->
+        <header>
+            <h1>MapCast - Display Weather</h1>
+            <p>Click on an area to display weather</p>
+        </header>
+        <!-- Search bar for city lookup -->
+        <div class="search-bar-container">
+            <input type="text" id="searchInput" placeholder="Search for a city...">
+            <button id="searchButton">Search</button>
+        </div>
+        <!-- Map display area -->
+        <div id="map"></div>
+    </div>
+    
+    <!-- Leaflet JS for interactive maps -->
+    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+    <!-- Main app script -->
+    <script src="script.js"></script>
+</body>
+
+</html>
