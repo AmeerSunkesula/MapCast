@@ -1,7 +1,7 @@
 
 # MapCast
 
-MapCast is an interactive, map-based weather web app. Users can click anywhere on the map or search global cities to instantly view current weather details, including temperature, humidity, wind speed, and live weather icons—powered by the OpenWeatherMap API!
+MapCast is an interactive, map-based weather web app. Users can click anywhere on the map or search global cities to instantly view current weather details, including temperature, humidity, wind speed, and live weather icons,powered by the OpenWeatherMap API!
 
 ## 🌍 Features
 
